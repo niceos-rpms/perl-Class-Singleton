@@ -1,0 +1,99 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:perl-class-singleton:perl-class-singleton:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "perl",
+      "perl(ExtUtils::MakeMaker)"
+    ],
+    "Requires": [
+      "perl"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/perl-Class-Singleton@1.6-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "ee471f72ba38cba9d417354649efecf484e31830b367f276c0bf77f030cb35b7",
+  "metadata_format": 2,
+  "package_dir": "perl-Class-Singleton",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/perl-Class-Singleton.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "Class-Singleton-1.6.tar.gz",
+        "gost12": "69c364b4a9d496d56d2c809b8336eca3817c6f87d2181ed63196e370548bdd2d",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "Class-Singleton-1.6.tar.gz",
+        "remote_url": "https://cpan.metacpan.org/authors/id/S/SH/SHAY/Class-Singleton-1.6.tar.gz",
+        "sha256": "27ba13f0d9512929166bbd8c9ef95d90d630fc80f0c9a1b7458891055e9282a4",
+        "size": 16164,
+        "token": "https://cpan.metacpan.org/authors/id/S/SH/SHAY/Class-Singleton-1.6.tar.gz",
+        "wanted": "Class-Singleton-1.6.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "1.6-1",
+    "gost12": "6d507f55128f9d909c57fa491bd78698ca9ccb7486388c5f345715ad600e93b8",
+    "license": "Artistic-1.0-Perl",
+    "name_tag": "perl-Class-Singleton",
+    "preprocessed_sha256": "dc13a374f30db002d297bc424472880126e43f587419f78efabdec03136deefa",
+    "release": "1",
+    "sha256": "128c8150498d8af0b8266c1de148e763a0e0d7b656cc676cbd25d6e470601fcb",
+    "summary": "Implementation of the Singleton design pattern for Perl",
+    "url": "https://metacpan.org/pod/Class::Singleton",
+    "version": "1.6"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "cpan.metacpan.org",
+      "metacpan.org"
+    ]
+  }
+}

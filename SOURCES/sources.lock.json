@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "Class-Singleton-1.6.tar.gz",
+      "gost12": "69c364b4a9d496d56d2c809b8336eca3817c6f87d2181ed63196e370548bdd2d",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "Class-Singleton-1.6.tar.gz",
+      "remote_url": "https://cpan.metacpan.org/authors/id/S/SH/SHAY/Class-Singleton-1.6.tar.gz",
+      "sha256": "27ba13f0d9512929166bbd8c9ef95d90d630fc80f0c9a1b7458891055e9282a4",
+      "size": 16164,
+      "token": "https://cpan.metacpan.org/authors/id/S/SH/SHAY/Class-Singleton-1.6.tar.gz",
+      "wanted": "Class-Singleton-1.6.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "perl-Class-Singleton",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "1.6-1",
+    "name": "perl-Class-Singleton",
+    "release": "1",
+    "version": "1.6"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "perl-Class-Singleton.spec",
+    "gost12": "6d507f55128f9d909c57fa491bd78698ca9ccb7486388c5f345715ad600e93b8",
+    "preprocessed_sha256": "dc13a374f30db002d297bc424472880126e43f587419f78efabdec03136deefa",
+    "sha256": "128c8150498d8af0b8266c1de148e763a0e0d7b656cc676cbd25d6e470601fcb"
+  }
+}

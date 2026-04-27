@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/pod/Class::Singleton"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Artistic-1.0-Perl"
+          }
+        }
+      ],
+      "name": "perl-Class-Singleton",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-Class-Singleton"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.6-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "128c8150498d8af0b8266c1de148e763a0e0d7b656cc676cbd25d6e470601fcb"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "ee471f72ba38cba9d417354649efecf484e31830b367f276c0bf77f030cb35b7"
+        }
+      ],
+      "purl": "pkg:rpm/perl-Class-Singleton@1.6-1",
+      "type": "library",
+      "version": "1.6-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "27ba13f0d9512929166bbd8c9ef95d90d630fc80f0c9a1b7458891055e9282a4"
+        }
+      ],
+      "name": "Class-Singleton-1.6.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://cpan.metacpan.org/authors/id/S/SH/SHAY/Class-Singleton-1.6.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "Class-Singleton-1.6.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/pod/Class::Singleton"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Artistic-1.0-Perl"
+          }
+        }
+      ],
+      "name": "perl-Class-Singleton",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-Class-Singleton"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.6-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "128c8150498d8af0b8266c1de148e763a0e0d7b656cc676cbd25d6e470601fcb"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "ee471f72ba38cba9d417354649efecf484e31830b367f276c0bf77f030cb35b7"
+        }
+      ],
+      "purl": "pkg:rpm/perl-Class-Singleton@1.6-1",
+      "type": "library",
+      "version": "1.6-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
